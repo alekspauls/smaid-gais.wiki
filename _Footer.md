@@ -25,6 +25,7 @@ Katra ievadizvades tapa ir gan input, gan output, un to var izmantot vienlaikus 
 ### 1. Kaut kāda veida neliels transportlīdzeklis
 Vēlētos izveidot ko šādu, jo manuprāt tas būtu, kas interesants, ko gan izveidot, gan rādīt mazāku klašu skolēniem. Kā arī tas, ka mani vienmēr ir saistījuši lielāki vai mazāki transportlīdzekļi.
 Nepieciešams būtu čips ar kodiem kas palīdzētu transportlīdzeklim pārvietoties, kā arī «dzelži», no kā tiks izveidots šis transportlīdzeklītis…
+
 ### 2. Praktiski lietojams gaismu slēgums
 Vēlētos izveidot ko šādu, jo vienmēr licies ļoti interesanti vērot gaismas slēgumus, kaut vai pašam ar elektroniku tik labi nesokas.
 Būtu nepieciešams čips ar kodu, kas atļauj gaismām slēgāties, kaut kādā noteiktā sistēmā, kā arī diodītes un savienotāvadi.
