@@ -2,6 +2,22 @@
 # Github Wiki par Arduino
 ##  Par Arduino
 ### Arduino ir visiem pieejams hardwear un softwear kompanija, projekts un lietotāju sabiedrība, kas dizainē un izstrādā mikrokontrolierus un to piederumus.
+## Sagatavoties darbam ar Arduino, iespējas to programmēt
+Pirmkārt, iegādāties «velkošu» datoru, ja tāda nav;
+Šīs ir darbības, kas jāveic, lai darbotos:
+Iegūt Arduino boardu;
+Lejupielādēt Arduino vidi;
+USB draiveru instalēšana;
+Boarda savienošana;
+Augšupielādēt programmu.
+
+## Kā var programmēt Arduino?
+Valodas ir:
+C;
+C++;
+IDE ir atvērtā pirmkoda Arduino programmatūra (IDE) kas ļauj ērti rakstīt kodu un augšupielādēt to boardā. Tas darbojas sistēmās Windows, Mac OS X un Linux.
+Es pats personīgi neesmu saskāries (cik man zināms) ar nekāda veida programmēšanu, ja neskaita stundas Programmēšanas pamatos.
+
 ## Par Arduino Nano
 Arduino Nano ir neliela, pilnvērtīga un platei draudzīga plate, kuras pamatā ir ATmega328P; tas pats UNO boarda savienojums un specifikācijas tiek piedāvātas mazākā formā.
 
@@ -19,6 +35,7 @@ Atmega 328 ir augstas veiktspējas mikromikročipa 8 bitu AVR RISC-bāzes mikrok
 
 ## I/O Pini
 Katra ievadizvades tapa ir gan input, gan output, un to var izmantot vienlaikus kā abas. Ievades tapas izmanto, lai nolasītu ārpasauli, un izvades tapas izmanto, lai kontrolētu ārējo pasauli. Piemēram, The TigerStop ir 8 I/O tapas.
+Vajadzība - Ievades tapas ir paredzētas sausu kontaktu nolasīšanai, jo tām nav nepieciešams ārējais spriegums.
 
 ## 3 arduino projektus kurus es vēlētos izveidot
 
