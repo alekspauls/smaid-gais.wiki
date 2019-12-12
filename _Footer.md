@@ -1,3 +1,4 @@
+
 # Github Wiki par Arduino
 ##  Par Arduino
 ### Arduino ir visiem pieejams hardwear un softwear kompanija, projekts un lietotāju sabiedrība, kas dizainē un izstrādā mikrokontrolierus un to piederumus.
