@@ -1,0 +1,33 @@
+# Github Wiki par Arduino
+##  Par Arduino
+### Arduino ir visiem pieejams hardwear un softwear kompanija, projekts un lietotāju sabiedrība, kas dizainē un izstrādā mikrokontrolierus un to piederumus.
+## Par Arduino Nano
+Arduino Nano ir neliela, pilnvērtīga un platei draudzīga plate, kuras pamatā ir ATmega328P; tas pats UNO boarda savienojums un specifikācijas tiek piedāvātas mazākā formā.
+
+1.  Seriālā: 0 (RX) un 1 (TX). Izmanto, lai saņemtu (RX) un pārraidītu (TX) TTL sērijas datus. Šīs tapas ir savienotas ar attiecīgajām FTDI USB-to-TTL sērijas čipa tapām.
+
+2. Ārējie pārtraukumi: 2 un 3. Šīs tapas var konfigurēt, lai izraisītu pārtraukumus uz zemas vērtības, pieaugošas vai krītošas malas vai vērtības izmaiņām. Detalizētu informāciju skatiet attachInterrupt () funkcijā.
+
+3. PWM: 3, 5, 6, 9, 10 un 11. Nodrošina 8 bitu PWM izvadi ar funkciju analogWrite ().
+
+4. SPI: 10 (SS), 11 (MOSI), 12 (MISO), 13 (SCK). Šīs tapas atbalsta SPI saziņu, kas, lai gan to nodrošina pamatā esošā aparatūra, pašlaik nav iekļauta Arduino valodā.
+
+5. VADA: 13. Ir iebūvēts VADS, kas savienots ar ciparu spraudni 13. Ja tapa IR AUGSTA vērtība, TĀ ir ieslēgta, kad tapa ir ZEMA, tā ir izslēgta.
+## Par Atmega 328
+Atmega 328 ir augstas veiktspējas mikromikročipa 8 bitu AVR RISC-bāzes mikrokontrolieri apvieno 32KB ISP zibatmiņas ar lasīšanas un rakstīšanas iespējām, un citas lietas. Ierīce darbojas starp 1,8-5,5 voltiem.
+
+## I/O Pini
+Katra ievadizvades tapa ir gan input, gan output, un to var izmantot vienlaikus kā abas. Ievades tapas izmanto, lai nolasītu ārpasauli, un izvades tapas izmanto, lai kontrolētu ārējo pasauli. Piemēram, The TigerStop ir 8 I/O tapas.
+
+## 3 arduino projektus kurus es vēlētos izveidot
+
+### 1. Kaut kāda veida neliels transportlīdzeklis
+Vēlētos izveidot ko šādu, jo manuprāt tas būtu, kas interesants, ko gan izveidot, gan rādīt mazāku klašu skolēniem. Kā arī tas, ka mani vienmēr ir saistījuši lielāki vai mazāki transportlīdzekļi.
+Nepieciešams būtu čips ar kodiem kas palīdzētu transportlīdzeklim pārvietoties, kā arī «dzelži», no kā tiks izveidots šis transportlīdzeklītis…
+### 2. Praktiski lietojams gaismu slēgums
+Vēlētos izveidot ko šādu, jo vienmēr licies ļoti interesanti vērot gaismas slēgumus, kaut vai pašam ar elektroniku tik labi nesokas.
+Būtu nepieciešams čips ar kodu, kas atļauj gaismām slēgāties, kaut kādā noteiktā sistēmā, kā arī diodītes un savienotāvadi.
+### 3. Piedzīvot mana Fusion darba realistisku lidošanu
+Vēlētos izveidot šo, jo savā Fusion projektā izveidju drona skeletu,tomēr tajā nebija nedz sirds, nedz orgānu, lai tas funkcionētu, kā vēlētos, tādēļ uzskatu šī būtu laba iespēja to realizēt.
+Būtu nepieciešams kods, ar kura palīdzību, caur čipu, varētu likt propelleriem griesties (tos visus var atrast githubā)
+
