@@ -48,6 +48,7 @@ Arduino IDE - https://www.arduino.cc/en/Main/Software ;
 ### 1. Kaut kāda veida neliels transportlīdzeklis
 Vēlētos izveidot ko šādu, jo manuprāt tas būtu, kas interesants, ko gan izveidot, gan rādīt mazāku klašu skolēniem. Kā arī tas, ka mani vienmēr ir saistījuši lielāki vai mazāki transportlīdzekļi.
 Nepieciešams būtu čips ar kodiem kas palīdzētu transportlīdzeklim pārvietoties, kā arī «dzelži», no kā tiks izveidots šis transportlīdzeklītis…
+![](https://www.bing.com/images/search?view=detailV2&ccid=gxw2lMfG&id=3326CC0F039677AD4743A5DBB98071031CE78F44&thid=OIP.gxw2lMfGCLSrlfJomzR-ewHaE8&mediaurl=http%3a%2f%2f2manyprojects.net%2farduino-starter-kit%2fwp-content%2fuploads%2f2014%2f06%2fhome_page-_.jpg&exph=768&expw=1152&q=arduino+projects&simid=608042737090366248&selectedIndex=23)
 
 ### 2. Praktiski lietojams gaismu slēgums
 Vēlētos izveidot ko šādu, jo vienmēr licies ļoti interesanti vērot gaismas slēgumus, kaut vai pašam ar elektroniku tik labi nesokas.
